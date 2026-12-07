@@ -1,5 +1,5 @@
 pkgname=detect-it-easy
-pkgver=4.0.0
+pkgver=4.1.0
 pkgrel=0
 
 pkgdesc="Detect It Easy (DIE) is a program for determining types of files"
