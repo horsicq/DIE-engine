@@ -156,5 +156,7 @@ int main(int argc, char **argv)
         }
         if (status != DatabaseUpdater::Ok && status != DatabaseUpdater::Available) writeText(stderr, "die-update: " + info.message + '\n');
     }
+    // With Qt 5 on Windows, redirected output can be lost at exit after a system proxy lookup.
+    std::fflush(stdout);
     return status;
 }
