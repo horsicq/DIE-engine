@@ -6,7 +6,7 @@
 #
 # Deliberately NOT part of this list:
 #   * main_gui.cpp - a test executable brings its own main().
-#   * rsrc.qrc / res.qrc - each target compiles the resources itself. Qt only
+#   * DIEGUI_RESOURCES - each target compiles the resources itself. Qt only
 #     auto-initialises resources linked into an executable; routed through a static
 #     library they need an explicit Q_INIT_RESOURCE and would silently come up empty.
 #   * the Windows .rc and the macOS .icns, which are packaging inputs of the
@@ -18,6 +18,12 @@ include(${CMAKE_SOURCE_DIR}/dep/XMIMEWidget/xmimewidget.cmake)
 include(${CMAKE_SOURCE_DIR}/dep/FormatWidgets/formatwidgets.cmake)
 include(${CMAKE_SOURCE_DIR}/dep/XSingleApplication/xsingleapplication.cmake)
 include(${CMAKE_SOURCE_DIR}/dep/XAboutWidget/xaboutwidget.cmake)
+
+set(DIEGUI_RESOURCES
+    ${CMAKE_CURRENT_LIST_DIR}/rsrc.qrc
+    ${CMAKE_CURRENT_LIST_DIR}/res.qrc
+    ${CMAKE_SOURCE_DIR}/dep/XStyles/xstyles.qrc
+)
 
 set(DIEGUI_SOURCES
     ${XMIMEWIDGET_SOURCES}

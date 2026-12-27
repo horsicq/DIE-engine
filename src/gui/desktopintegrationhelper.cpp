@@ -346,11 +346,10 @@ bool DesktopIntegrationHelper::AddJumpListTasks(const std::vector<JumpListTask>&
 
 void DesktopIntegrationHelper::ShowToastNotification(const QString& message, const QString& appId, QSystemTrayIcon::MessageIcon icon, int timeoutMs)
 {
-    DesktopIntegrationHelper& instance = GetInstance();
-
     qDebug() << "Showing toast notification";
 
 #ifdef Q_OS_LINUX
+    Q_UNUSED(icon)
     qDebug() << "Using notify-send for Linux notification";
     const QStringList arguments = {"-t", QString::number(timeoutMs), "--", appId, message};
     qDebug() << "Executing notify-send with arguments:" << arguments;
@@ -360,6 +359,7 @@ void DesktopIntegrationHelper::ShowToastNotification(const QString& message, con
         qDebug() << "notify-send failed, ensure libnotify-bin is installed";
     }
 #else
+    DesktopIntegrationHelper& instance = GetInstance();
     qDebug() << "System tray available:" << QSystemTrayIcon::isSystemTrayAvailable();
     qDebug() << "Tray icon valid:" << (instance.m_trayIcon != nullptr);
 

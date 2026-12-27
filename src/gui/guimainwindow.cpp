@@ -381,22 +381,28 @@ void GuiMainWindow::updateDatabaseError(QProcess::ProcessError error)
     emit databaseUpdateCompleted(false, false);
 
     if (qApp->property("dieUpdateSmoke").toBool()) {
-        qApp->exit(DieUpdater::CANNOT_RUN);
-    } else {
+        qApp->exit(m_bUpdateCancelled ? 6 : DieUpdater::CANNOT_RUN);
+    } else if (!m_bUpdateCancelled) {
         _showUpdateMessage(this, QMessageBox::Critical, tr("Update database"), sError);
     }
 }
 
 void GuiMainWindow::cancelDatabaseUpdate()
 {
-    if (!m_pUpdateProcess || m_pUpdateProcess->state() == QProcess::NotRunning) {
+    if (!m_pUpdateProcess || m_bUpdateCancelled || m_pUpdateProcess->state() == QProcess::NotRunning) {
         return;
     }
     m_bUpdateCancelled = true;
     if (m_pUpdateProgress) {
         m_pUpdateProgress->setCancelButton(nullptr);
     }
-    m_pUpdateProcess->terminate();
+    // Before exec the child may still have the parent's signal handlers.
+    // Wait for Qt to confirm startup without blocking the GUI thread.
+    if (m_pUpdateProcess->state() == QProcess::Starting) {
+        connect(m_pUpdateProcess, &QProcess::started, m_pUpdateProcess, &QProcess::terminate);
+    } else {
+        m_pUpdateProcess->terminate();
+    }
 }
 
 void GuiMainWindow::databaseScanStarted()

@@ -24,6 +24,9 @@ option(WITH_PDFJSEMUL "Use PDF JavaScript emulator" ON)
 
 # The widget sources live in diegui.cmake so ../../tests can build the very same
 # list; only main() and the resources are added on top of it here.
+if(DIE_QT_MAJOR EQUAL 5)
+    set(DIE_QT5_QML ${DIE_QT5_QML_GUI})  # The script engine of this target, for die_script.cmake too
+endif()
 include(${CMAKE_CURRENT_LIST_DIR}/diegui.cmake)
 
 if(UNIX AND NOT APPLE)
@@ -33,9 +36,8 @@ endif()
 set(DIE_GUI_TARGET DetectItEasy)
 set(DIE_GUI_SOURCES
     ${DIEGUI_SOURCES}
+    ${DIEGUI_RESOURCES}
     main_gui.cpp
-    rsrc.qrc
-    res.qrc
 )
 
 if(WIN32 AND EXISTS "${X_WINDOWS_RESOURCE_ICON_RC_IN}")
@@ -112,12 +114,12 @@ if(TARGET die_update)
     endif()
 endif()
 
-if(DIE_QT_MAJOR EQUAL 5)
+if(DIE_QT_MAJOR EQUAL 5 AND NOT DIE_QT5_QML)
     target_link_libraries(${DIE_GUI_TARGET} PRIVATE
         Qt5::Script
         Qt5::ScriptTools
     )
-elseif(DIE_QT_MAJOR GREATER_EQUAL 6)
+else()
     target_link_libraries(${DIE_GUI_TARGET} PRIVATE
         Qt${DIE_QT_MAJOR}::Qml
     )

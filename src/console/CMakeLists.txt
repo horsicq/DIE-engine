@@ -70,9 +70,9 @@ if(TARGET die_update)
         VERBATIM)
 endif()
 
-if(DIE_QT_MAJOR EQUAL 5)
+if(DIE_QT_MAJOR EQUAL 5 AND NOT DIE_QT5_QML)
     target_link_libraries(diec PRIVATE Qt5::Script)
-elseif(DIE_QT_MAJOR GREATER_EQUAL 6)
+else()
     target_link_libraries(diec PRIVATE Qt${DIE_QT_MAJOR}::Qml)
 endif()
 

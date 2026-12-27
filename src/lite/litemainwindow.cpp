@@ -133,11 +133,12 @@ void LiteMainWindow::process()
         XScanEngine::setScanFlags(&scanOptions, ui->comboBoxFlags->getValue().toULongLong());
         XScanEngine::setDatabases(&scanOptions, ui->comboBoxDatabases->getValue().toULongLong());
 
+        XBinary::PDSTRUCT pdStruct = XBinary::createPdStruct();
         if (!g_bInit) {
-            g_bInit = g_pDieScript->loadDatabase(&scanOptions, nullptr);
+            g_bInit = g_pDieScript->loadDatabase(&scanOptions, &pdStruct);
         }
 
-        XScanEngine::SCAN_RESULT scanResult = g_pDieScript->scanFile(_sFileName, &scanOptions);
+        XScanEngine::SCAN_RESULT scanResult = g_pDieScript->scanFile(_sFileName, &scanOptions, &pdStruct);
 
         ScanItemModel model(&scanOptions, &(scanResult.listRecords), 1, nullptr);
 

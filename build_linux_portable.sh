@@ -43,7 +43,7 @@ if [ -n "$QT_PREFIX_PATH" ]; then
     X_QT_INSTALL_LIBS="$QT_PREFIX_PATH/lib"
     X_QT_INSTALL_PLUGINS="$QT_PREFIX_PATH/plugins"
     for lib in libQt5Core libQt5Gui libQt5Widgets libQt5Svg libQt5Sql libQt5Network \
-               libQt5OpenGL libQt5DBus libQt5XcbQpa libQt5Script libQt5ScriptTools \
+               libQt5OpenGL libQt5DBus libQt5XcbQpa libQt5Qml libQt5Script libQt5ScriptTools \
                libQt5Concurrent libQt5PrintSupport; do
         lib_file=$(find "$X_QT_INSTALL_LIBS" -maxdepth 1 -name "${lib}.so.5" 2>/dev/null | head -1)
         [ -n "$lib_file" ] && cp -Lf "$lib_file" "$PACKAGE_DIR/base/"

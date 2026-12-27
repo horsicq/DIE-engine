@@ -80,9 +80,9 @@ target_link_libraries(DetectItEasyLite PRIVATE
     Qt${DIE_QT_MAJOR}::Concurrent
 )
 
-if(DIE_QT_MAJOR EQUAL 5)
+if(DIE_QT_MAJOR EQUAL 5 AND NOT DIE_QT5_QML)
     target_link_libraries(DetectItEasyLite PRIVATE Qt5::Script)
-elseif(DIE_QT_MAJOR GREATER_EQUAL 6)
+else()
     target_link_libraries(DetectItEasyLite PRIVATE Qt${DIE_QT_MAJOR}::Qml)
 endif()
 
