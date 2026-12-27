@@ -225,4 +225,9 @@ endif()
 if(WIN32)
     include(${CMAKE_SOURCE_DIR}/dep/build_tools/cmake/deploy_qt_windows.cmake)
     include(${CMAKE_SOURCE_DIR}/dep/build_tools/cmake/deploy_msvc.cmake)
+    # Qt 5 loads OpenSSL 1.1 at run time for HTTPS (die-update). Qt 6 uses Schannel.
+    # deploy_openssl.cmake selects the DLLs by host CPU, so it only suits x64 builds.
+    if(DIE_QT_MAJOR EQUAL 5 AND CMAKE_SIZEOF_VOID_P EQUAL 8)
+        include(${CMAKE_SOURCE_DIR}/dep/build_tools/cmake/deploy_openssl.cmake)
+    endif()
 endif()
