@@ -106,6 +106,7 @@ protected:
 
 private:
     Ui::GuiMainWindow *ui;
+    QString m_sLoadedFileName;
     XOptions g_xOptions;
     XShortcuts g_xShortcuts;
     QMenu *g_pRecentFilesMenu;

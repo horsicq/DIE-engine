@@ -22,6 +22,7 @@
 
 #include <QDialog>
 #include <QDialogButtonBox>
+#include <QFile>
 #include <QFileInfo>
 #include <QGuiApplication>
 #include <QLabel>
@@ -419,7 +420,7 @@ void GuiMainWindow::databaseScanFinished()
 
 QString GuiMainWindow::getCurrentFileName()
 {
-    return ui->lineEditFileName->text();
+    return m_sLoadedFileName;
 }
 
 void GuiMainWindow::adjustView()
@@ -477,30 +478,35 @@ void GuiMainWindow::errorMessageSlot(const QString &sText)
 void GuiMainWindow::_process(const QString &sName)
 {
     if (sName.isEmpty()) {
+        ui->lineEditFileName->setText(m_sLoadedFileName);
         return;
     }
 
-    // Reached from the command line, drag-and-drop, the recent files menu, a second
-    // instance and the name edit alike, so the path is not known to be usable here.
-    // Only outright missing paths and directories are rejected: block/character
-    // devices are legitimate targets for a binary identifier and QFileInfo::isFile()
-    // is false for them.
+    // All open requests, including drops and Return in the name edit, arrive here.
     QFileInfo fileInfo(sName);
+    QString sError;
 
     if (!fileInfo.exists()) {
-        errorMessageSlot(QString("%1: %2").arg(tr("Cannot find file"), sName));
+        sError = QString("%1: %2").arg(tr("Cannot find file"), sName);
+    } else if (fileInfo.isDir()) {
+        sError = QString("%1: %2").arg(tr("Cannot open file"), sName);
+    } else if (fileInfo.isFile()) {
+        // A sharing violation can prevent opening an existing file. Close the
+        // probe before handing off to FormatsWidget. Devices open there directly.
+        QFile file(sName);
+        if (!file.open(QIODevice::ReadOnly)) {
+            sError = QString("%1: %2\n%3").arg(tr("Cannot open file"), sName, file.errorString());
+        }
+    }
 
+    if (!sError.isEmpty()) {
+        ui->lineEditFileName->setText(m_sLoadedFileName);
+        errorMessageSlot(sError);
         return;
     }
 
-    if (fileInfo.isDir()) {
-        errorMessageSlot(QString("%1: %2").arg(tr("Cannot open file"), sName));
-
-        return;
-    }
-
-    ui->lineEditFileName->setText(QDir().toNativeSeparators(sName));
-
+    m_sLoadedFileName = QDir::toNativeSeparators(sName);
+    ui->lineEditFileName->setText(m_sLoadedFileName);
     ui->widgetFormats->setFileName(sName, g_xOptions.isScanAfterOpen());
 
     adjustFile();
