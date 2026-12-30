@@ -5,7 +5,7 @@
     <name>ArchiveExplorerWidget</name>
     <message>
         <source>Archive Explorer</source>
-        <translation>Archive Explorer</translation>
+        <translation>Arşiv gezgini</translation>
     </message>
     <message>
         <source>Hex</source>
@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Cannot open archive</source>
-        <translation>Cannot open archive</translation>
+        <translation>Arşiv açılamadı</translation>
     </message>
 </context>
 <context>
@@ -194,7 +194,7 @@
     </message>
     <message>
         <source>Unknown compression method</source>
-        <translation>Unknown compression method</translation>
+        <translation>Bilinmeyen sıkıştırma yöntemi</translation>
     </message>
 </context>
 <context>
@@ -431,7 +431,7 @@
     </message>
     <message>
         <source>Log</source>
-        <translation>Log</translation>
+        <translation>Günlük</translation>
     </message>
     <message>
         <source>Scan</source>
@@ -451,7 +451,7 @@
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
     <message>
         <source>Copy as</source>
@@ -647,11 +647,11 @@
     </message>
     <message>
         <source>Invalid parameters provided</source>
-        <translation>Invalid parameters provided</translation>
+        <translation>Geçersiz parametreler girildi</translation>
     </message>
     <message>
         <source>File name cannot be empty</source>
-        <translation>File name cannot be empty</translation>
+        <translation>Dosya adı boş olamaz</translation>
     </message>
 </context>
 <context>
@@ -694,7 +694,7 @@
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
     <message>
         <source>Text documents</source>
@@ -789,7 +789,7 @@
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
 </context>
 <context>
@@ -827,7 +827,7 @@
     </message>
     <message>
         <source>Endianness</source>
-        <translation>Endianness</translation>
+        <translation>Bayt sırası</translation>
     </message>
     <message>
         <source>Offset</source>
@@ -851,7 +851,7 @@
     </message>
     <message>
         <source>Binary</source>
-        <translation>Binary</translation>
+        <translation>İkili</translation>
     </message>
 </context>
 <context>
@@ -1132,7 +1132,7 @@
     </message>
     <message>
         <source>Opcode</source>
-        <translation>Opcode</translation>
+        <translation>İşlem kodu</translation>
     </message>
 </context>
 <context>
@@ -1278,7 +1278,7 @@
     </message>
     <message>
         <source>Endianness</source>
-        <translation>Endianness</translation>
+        <translation>Bayt sırası</translation>
     </message>
     <message>
         <source>Hex</source>
@@ -1587,7 +1587,7 @@
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
     <message>
         <source>Text documents</source>
@@ -1652,11 +1652,11 @@
     </message>
     <message>
         <source>Text color</source>
-        <translation>Text color</translation>
+        <translation>Metin rengi</translation>
     </message>
     <message>
         <source>Background color</source>
-        <translation>Background color</translation>
+        <translation>Arka plan rengi</translation>
     </message>
     <message>
         <source>Group</source>
@@ -1788,7 +1788,7 @@
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
     <message>
         <source>Text documents</source>
@@ -1822,7 +1822,7 @@
     <name>DialogXScanSort</name>
     <message>
         <source>Collection</source>
-        <translation>Collection</translation>
+        <translation>Koleksiyon</translation>
     </message>
     <message>
         <source>Close</source>
@@ -2046,7 +2046,7 @@
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
 </context>
 <context>
@@ -2139,7 +2139,7 @@
     </message>
     <message>
         <source>Entry point</source>
-        <translation>Entry point</translation>
+        <translation>Giriş noktası</translation>
     </message>
     <message>
         <source>Memory map</source>
@@ -2251,7 +2251,7 @@
     </message>
     <message>
         <source>Endianness</source>
-        <translation>Endianness</translation>
+        <translation>Bayt sırası</translation>
     </message>
     <message>
         <source>Mode</source>
@@ -2275,7 +2275,7 @@
     </message>
     <message>
         <source>Binary</source>
-        <translation>Binary</translation>
+        <translation>İkili</translation>
     </message>
     <message>
         <source>Open directory</source>
@@ -2519,7 +2519,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Opcode</source>
-        <translation>Opcode</translation>
+        <translation>İşlem kodu</translation>
     </message>
     <message>
         <source>Value</source>
@@ -2994,7 +2994,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Entry point</source>
-        <translation>Entry point</translation>
+        <translation>Giriş noktası</translation>
     </message>
     <message>
         <source>Export</source>
@@ -3366,7 +3366,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Compressed size</source>
-        <translation>Compressed size</translation>
+        <translation>Sıkıştırılmış boyut</translation>
     </message>
     <message>
         <source>Size</source>
@@ -3374,11 +3374,11 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream offset</source>
-        <translation>Stream offset</translation>
+        <translation>Akış ofseti</translation>
     </message>
     <message>
         <source>Stream size</source>
-        <translation>Stream size</translation>
+        <translation>Akış boyutu</translation>
     </message>
     <message>
         <source>Method</source>
@@ -3398,7 +3398,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Part</source>
-        <translation>Part</translation>
+        <translation>Bölüm</translation>
     </message>
     <message>
         <source>Hex</source>
@@ -3406,7 +3406,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Compress</source>
-        <translation>Compress</translation>
+        <translation>Sıkıştır</translation>
     </message>
     <message>
         <source>U.Size</source>
@@ -3454,7 +3454,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Table Directory</source>
-        <translation>Table Directory</translation>
+        <translation>Tablo dizini</translation>
     </message>
     <message>
         <source>Table</source>
@@ -3462,7 +3462,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Tag</source>
-        <translation>Tag</translation>
+        <translation>Etiket</translation>
     </message>
     <message>
         <source>Signature</source>
@@ -3470,7 +3470,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Chunk</source>
-        <translation>Chunk</translation>
+        <translation>Parça</translation>
     </message>
     <message>
         <source>Box</source>
@@ -3546,7 +3546,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Section</source>
@@ -3602,7 +3602,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Encrypted</source>
-        <translation>Encrypted</translation>
+        <translation>Şifrelenmiş</translation>
     </message>
     <message>
         <source>Cannot open file</source>
@@ -3618,7 +3618,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Raw</source>
-        <translation>Raw</translation>
+        <translation>Ham</translation>
     </message>
     <message>
         <source>Format</source>
@@ -3630,7 +3630,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Entry point</source>
-        <translation>Entry point</translation>
+        <translation>Giriş noktası</translation>
     </message>
     <message>
         <source>Section name</source>
@@ -3654,7 +3654,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Auto</source>
-        <translation>Auto</translation>
+        <translation>Otomatik</translation>
     </message>
     <message>
         <source>Obfuscator</source>
@@ -3893,7 +3893,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Endianness</source>
-        <translation>Endianness</translation>
+        <translation>Bayt sırası</translation>
     </message>
     <message>
         <source>Info</source>
@@ -3976,7 +3976,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
     <message>
         <source>strings</source>
@@ -4128,7 +4128,7 @@ Would you like to download them now?</source>
     <name>XAVI</name>
     <message>
         <source>RIFF Header</source>
-        <translation>RIFF Header</translation>
+        <translation>RIFF başlığı</translation>
     </message>
     <message>
         <source>Data</source>
@@ -4163,7 +4163,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Social Media</source>
-        <translation>Social Media</translation>
+        <translation>Sosyal medya</translation>
     </message>
     <message>
         <source>Update information</source>
@@ -4284,19 +4284,19 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Hex view not implemented yet</source>
-        <translation>Hex view not implemented yet</translation>
+        <translation>Onaltılık görünüm henüz desteklenmiyor</translation>
     </message>
     <message>
         <source>Strings view not implemented yet</source>
-        <translation>Strings view not implemented yet</translation>
+        <translation>Dizge görünümü henüz desteklenmiyor</translation>
     </message>
     <message>
         <source>Entropy view not implemented yet</source>
-        <translation>Entropy view not implemented yet</translation>
+        <translation>Entropi görünümü henüz desteklenmiyor</translation>
     </message>
     <message>
         <source>Hash view not implemented yet</source>
-        <translation>Hash view not implemented yet</translation>
+        <translation>Özet görünümü henüz desteklenmiyor</translation>
     </message>
     <message>
         <source>Name</source>
@@ -4308,7 +4308,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Compressed</source>
-        <translation>Compressed</translation>
+        <translation>Sıkıştırılmış</translation>
     </message>
     <message>
         <source>Method</source>
@@ -4346,7 +4346,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Bitmap Data</source>
-        <translation>Bitmap Data</translation>
+        <translation>Bit eşlem verileri</translation>
     </message>
     <message>
         <source>Overlay</source>
@@ -4365,7 +4365,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Data</source>
@@ -4440,7 +4440,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Streams</source>
-        <translation>Streams</translation>
+        <translation>Akışlar</translation>
     </message>
     <message>
         <source>Invalid signature</source>
@@ -4535,7 +4535,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Data</source>
@@ -4595,7 +4595,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Overlay</source>
@@ -4621,7 +4621,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Data</source>
@@ -4716,11 +4716,11 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Encode</source>
-        <translation>Encode</translation>
+        <translation>Kodla</translation>
     </message>
     <message>
         <source>Decode</source>
-        <translation>Decode</translation>
+        <translation>Kodu çöz</translation>
     </message>
     <message>
         <source>Input</source>
@@ -4747,11 +4747,11 @@ Would you like to download them now?</source>
     <name>XDecompress</name>
     <message>
         <source>Invalid CRC</source>
-        <translation>Invalid CRC</translation>
+        <translation>Geçersiz CRC</translation>
     </message>
     <message>
         <source>Unknown compression method</source>
-        <translation>Unknown compression method</translation>
+        <translation>Bilinmeyen sıkıştırma yöntemi</translation>
     </message>
 </context>
 <context>
@@ -4822,7 +4822,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Remaining:</source>
-        <translation>Remaining:</translation>
+        <translation>Kalan:</translation>
     </message>
     <message>
         <source>Cancel</source>
@@ -4849,7 +4849,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Opcode</source>
-        <translation>Opcode</translation>
+        <translation>İşlem kodu</translation>
     </message>
     <message>
         <source>Comment</source>
@@ -4908,7 +4908,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Opcodes</source>
-        <translation>Opcodes</translation>
+        <translation>İşlem kodları</translation>
     </message>
     <message>
         <source>References</source>
@@ -5122,7 +5122,7 @@ Would you like to download them now?</source>
     <name>XExtractor</name>
     <message>
         <source>Mode is not available for this file type</source>
-        <translation>Mode is not available for this file type</translation>
+        <translation>Bu mod bu dosya türünde kullanılamaz</translation>
     </message>
 </context>
 <context>
@@ -5176,7 +5176,7 @@ Would you like to download them now?</source>
     <name>XFFlagsDialog</name>
     <message>
         <source>Edit Flags</source>
-        <translation>Edit Flags</translation>
+        <translation>Bayrakları düzenle</translation>
     </message>
     <message>
         <source>Value</source>
@@ -5195,7 +5195,7 @@ Would you like to download them now?</source>
     <name>XFListDialog</name>
     <message>
         <source>Select Value</source>
-        <translation>Select Value</translation>
+        <translation>Değer seç</translation>
     </message>
     <message>
         <source>Current</source>
@@ -5263,7 +5263,7 @@ Would you like to download them now?</source>
     <name>XFSizeDialog</name>
     <message>
         <source>Edit Size</source>
-        <translation>Edit Size</translation>
+        <translation>Boyutu düzenle</translation>
     </message>
     <message>
         <source>Hex</source>
@@ -5290,7 +5290,7 @@ Would you like to download them now?</source>
     <name>XFStringDialog</name>
     <message>
         <source>Edit String</source>
-        <translation>Edit String</translation>
+        <translation>Dizgeyi düzenle</translation>
     </message>
     <message>
         <source>OK</source>
@@ -5332,7 +5332,7 @@ Would you like to download them now?</source>
     <name>XFValueDialog</name>
     <message>
         <source>Edit Value</source>
-        <translation>Edit Value</translation>
+        <translation>Değeri düzenle</translation>
     </message>
     <message>
         <source>Hex</source>
@@ -5359,7 +5359,7 @@ Would you like to download them now?</source>
     <name>XFWidget</name>
     <message>
         <source>Show Offsets</source>
-        <translation>Show Offsets</translation>
+        <translation>Ofsetleri göster</translation>
     </message>
     <message>
         <source>Show Presentation</source>
@@ -5505,7 +5505,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Opcode</source>
-        <translation>Opcode</translation>
+        <translation>İşlem kodu</translation>
     </message>
     <message>
         <source>Value</source>
@@ -5572,19 +5572,19 @@ Would you like to download them now?</source>
     <name>XFormats</name>
     <message>
         <source>Cannot unpack</source>
-        <translation>Cannot unpack</translation>
+        <translation>Ayıklanamadı</translation>
     </message>
     <message>
         <source>Path traversal detected</source>
-        <translation>Path traversal detected</translation>
+        <translation>Dizin dışına erişim girişimi algılandı</translation>
     </message>
     <message>
         <source>Cannot decompress</source>
-        <translation>Cannot decompress</translation>
+        <translation>Sıkıştırma açılamadı</translation>
     </message>
     <message>
         <source>Cannot create</source>
-        <translation>Cannot create</translation>
+        <translation>Oluşturulamadı</translation>
     </message>
 </context>
 <context>
@@ -5607,7 +5607,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Compressed</source>
-        <translation>Compressed</translation>
+        <translation>Sıkıştırılmış</translation>
     </message>
     <message>
         <source>Method</source>
@@ -5714,11 +5714,11 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Logical Screen Descriptor</source>
-        <translation>Logical Screen Descriptor</translation>
+        <translation>Mantıksal ekran tanımlayıcısı</translation>
     </message>
     <message>
         <source>Global Color Table</source>
-        <translation>Global Color Table</translation>
+        <translation>Genel renk tablosu</translation>
     </message>
     <message>
         <source>Trailer</source>
@@ -5730,23 +5730,23 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Graphic Control Extension</source>
-        <translation>Graphic Control Extension</translation>
+        <translation>Grafik denetim uzantısı</translation>
     </message>
     <message>
         <source>Comment Extension</source>
-        <translation>Comment Extension</translation>
+        <translation>Yorum uzantısı</translation>
     </message>
     <message>
         <source>Application Extension</source>
-        <translation>Application Extension</translation>
+        <translation>Uygulama uzantısı</translation>
     </message>
     <message>
         <source>Plain Text Extension</source>
-        <translation>Plain Text Extension</translation>
+        <translation>Düz metin uzantısı</translation>
     </message>
     <message>
         <source>Extension</source>
-        <translation>Extension</translation>
+        <translation>Uzantı</translation>
     </message>
     <message>
         <source>Overlay</source>
@@ -5765,7 +5765,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Data</source>
@@ -5894,11 +5894,11 @@ Would you like to download them now?</source>
     <name>XISO9660</name>
     <message>
         <source>Reserved</source>
-        <translation>Reserved</translation>
+        <translation>Ayrılmış</translation>
     </message>
     <message>
         <source>Primary Volume Descriptor</source>
-        <translation>Primary Volume Descriptor</translation>
+        <translation>Birincil birim tanımlayıcısı</translation>
     </message>
     <message>
         <source>Data</source>
@@ -5917,11 +5917,11 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Entries</source>
-        <translation>Entries</translation>
+        <translation>Girdiler</translation>
     </message>
     <message>
         <source>Icon</source>
-        <translation>Icon</translation>
+        <translation>Simge</translation>
     </message>
     <message>
         <source>Overlay</source>
@@ -5979,11 +5979,11 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Info database update URL</source>
-        <translation>Info database update URL</translation>
+        <translation>Bilgi veritabanı güncelleme adresi</translation>
     </message>
     <message>
         <source>Update</source>
-        <translation>Update</translation>
+        <translation>Güncelle</translation>
     </message>
     <message>
         <source>Open directory</source>
@@ -6044,19 +6044,19 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Constant pool</source>
-        <translation>Constant pool</translation>
+        <translation>Sabit havuzu</translation>
     </message>
     <message>
         <source>Class info</source>
-        <translation>Class info</translation>
+        <translation>Sınıf bilgileri</translation>
     </message>
     <message>
         <source>Interfaces</source>
-        <translation>Interfaces</translation>
+        <translation>Arayüzler</translation>
     </message>
     <message>
         <source>Fields</source>
-        <translation>Fields</translation>
+        <translation>Alanlar</translation>
     </message>
     <message>
         <source>Methods</source>
@@ -6064,7 +6064,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Attributes</source>
-        <translation>Attributes</translation>
+        <translation>Öznitelikler</translation>
     </message>
     <message>
         <source>Overlay</source>
@@ -6166,7 +6166,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Data</source>
@@ -6189,7 +6189,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Data</source>
@@ -6345,7 +6345,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Endianness</source>
-        <translation>Endianness</translation>
+        <translation>Bayt sırası</translation>
     </message>
     <message>
         <source>Architecture</source>
@@ -6579,7 +6579,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Full</source>
-        <translation>Full</translation>
+        <translation>Tam</translation>
     </message>
     <message>
         <source>Analyzed</source>
@@ -6710,7 +6710,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Set system environment variable</source>
-        <translation>Set system environment variable</translation>
+        <translation>Sistem ortam değişkenini ayarla</translation>
     </message>
     <message>
         <source>Controls</source>
@@ -6738,11 +6738,11 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Read buffer size</source>
-        <translation>Read buffer size</translation>
+        <translation>Okuma arabelleği boyutu</translation>
     </message>
     <message>
         <source>File buffer size</source>
-        <translation>File buffer size</translation>
+        <translation>Dosya arabelleği boyutu</translation>
     </message>
     <message>
         <source>AVX2</source>
@@ -6774,7 +6774,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Features</source>
-        <translation>Features</translation>
+        <translation>Özellikler</translation>
     </message>
     <message>
         <source>Error</source>
@@ -6825,7 +6825,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Image</source>
@@ -6942,7 +6942,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Code Object</source>
-        <translation>Code Object</translation>
+        <translation>Kod nesnesi</translation>
     </message>
     <message>
         <source>Data</source>
@@ -7026,7 +7026,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Chunks</source>
-        <translation>Chunks</translation>
+        <translation>Parçalar</translation>
     </message>
 </context>
 <context>
@@ -7048,7 +7048,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Compressed Data</source>
-        <translation>Compressed Data</translation>
+        <translation>Sıkıştırılmış veriler</translation>
     </message>
 </context>
 <context>
@@ -7067,7 +7067,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Last error</source>
-        <translation>Last error</translation>
+        <translation>Son hata</translation>
     </message>
     <message>
         <source>Recursive scan</source>
@@ -7075,15 +7075,15 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Overlay scan</source>
-        <translation>Overlay scan</translation>
+        <translation>Ek veri taraması</translation>
     </message>
     <message>
         <source>Resource scan</source>
-        <translation>Resource scan</translation>
+        <translation>Kaynak taraması</translation>
     </message>
     <message>
         <source>Archive scan</source>
-        <translation>Archive scan</translation>
+        <translation>Arşiv taraması</translation>
     </message>
     <message>
         <source>Deep scan</source>
@@ -7158,7 +7158,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Archives</source>
-        <translation>Archives</translation>
+        <translation>Arşivler</translation>
     </message>
     <message>
         <source>Overlay</source>
@@ -7182,7 +7182,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Use cache</source>
-        <translation>Use cache</translation>
+        <translation>Önbelleği kullan</translation>
     </message>
     <message>
         <source>Highlight</source>
@@ -7202,7 +7202,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Update</source>
-        <translation>Update</translation>
+        <translation>Güncelle</translation>
     </message>
     <message>
         <source>Extra database</source>
@@ -7218,7 +7218,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>APK tool</source>
-        <translation>APK tool</translation>
+        <translation>APK aracı</translation>
     </message>
     <message>
         <source>Archive</source>
@@ -7270,7 +7270,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>DOS extender</source>
-        <translation>DOS extender</translation>
+        <translation>DOS genişleticisi</translation>
     </message>
     <message>
         <source>Format</source>
@@ -7278,7 +7278,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Game engine</source>
-        <translation>Game engine</translation>
+        <translation>Oyun motoru</translation>
     </message>
     <message>
         <source>Generic</source>
@@ -7334,7 +7334,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>PE tool</source>
-        <translation>PE tool</translation>
+        <translation>PE aracı</translation>
     </message>
     <message>
         <source>Personal data</source>
@@ -7366,7 +7366,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>SFX data</source>
-        <translation>SFX data</translation>
+        <translation>SFX verileri</translation>
     </message>
     <message>
         <source>Sign tool</source>
@@ -7424,11 +7424,11 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Collection</source>
-        <translation>Collection</translation>
+        <translation>Koleksiyon</translation>
     </message>
     <message>
         <source>Log</source>
-        <translation>Log</translation>
+        <translation>Günlük</translation>
     </message>
     <message>
         <source>Signatures</source>
@@ -7448,7 +7448,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
 </context>
 <context>
@@ -7467,7 +7467,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>All file types</source>
-        <translation>All file types</translation>
+        <translation>Tüm dosya türleri</translation>
     </message>
     <message>
         <source>All types</source>
@@ -7479,7 +7479,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Catalog</source>
-        <translation>Catalog</translation>
+        <translation>Katalog</translation>
     </message>
     <message>
         <source>Copy</source>
@@ -7491,7 +7491,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Open Directory</source>
-        <translation>Open Directory</translation>
+        <translation>Dizin aç</translation>
     </message>
 </context>
 <context>
@@ -7510,19 +7510,19 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Invalid data</source>
-        <translation>Invalid data</translation>
+        <translation>Geçersiz veri</translation>
     </message>
     <message>
         <source>Unexpected end of data</source>
-        <translation>Unexpected end of data</translation>
+        <translation>Veri beklenmedik şekilde sona erdi</translation>
     </message>
     <message>
         <source>Cannot unpack data</source>
-        <translation>Cannot unpack data</translation>
+        <translation>Veriler ayıklanamadı</translation>
     </message>
     <message>
         <source>Invalid format data</source>
-        <translation>Invalid format data</translation>
+        <translation>Geçersiz biçim verisi</translation>
     </message>
 </context>
 <context>
@@ -7757,7 +7757,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Entry point</source>
-        <translation>Entry point</translation>
+        <translation>Giriş noktası</translation>
     </message>
     <message>
         <source>Offset</source>
@@ -7777,7 +7777,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Opcode</source>
-        <translation>Opcode</translation>
+        <translation>İşlem kodu</translation>
     </message>
     <message>
         <source>Demangle</source>
@@ -7805,7 +7805,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Log</source>
-        <translation>Log</translation>
+        <translation>Günlük</translation>
     </message>
     <message>
         <source>Breakpoints</source>
@@ -8059,14 +8059,14 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Table Directory</source>
-        <translation>Table Directory</translation>
+        <translation>Tablo dizini</translation>
     </message>
 </context>
 <context>
     <name>XText</name>
     <message>
         <source>Text content</source>
-        <translation>Text content</translation>
+        <translation>Metin içeriği</translation>
     </message>
 </context>
 <context>
@@ -8099,7 +8099,7 @@ Would you like to download them now?</source>
     <name>XUDF</name>
     <message>
         <source>Anchor Volume Descriptor</source>
-        <translation>Anchor Volume Descriptor</translation>
+        <translation>Çapa birim tanımlayıcısı</translation>
     </message>
     <message>
         <source>Data</source>
@@ -8388,11 +8388,11 @@ Would you like to download them now?</source>
     <name>XXZ</name>
     <message>
         <source>Stream Header</source>
-        <translation>Stream Header</translation>
+        <translation>Akış başlığı</translation>
     </message>
     <message>
         <source>Stream Footer</source>
-        <translation>Stream Footer</translation>
+        <translation>Akış son bilgisi</translation>
     </message>
     <message>
         <source>Overlay</source>
@@ -8403,35 +8403,35 @@ Would you like to download them now?</source>
     <name>XYara</name>
     <message>
         <source>Invalid YARA compiler</source>
-        <translation>Invalid YARA compiler</translation>
+        <translation>Geçersiz YARA derleyicisi</translation>
     </message>
     <message>
         <source>Cannot open rules file</source>
-        <translation>Cannot open rules file</translation>
+        <translation>Kural dosyası açılamadı</translation>
     </message>
     <message>
         <source>Cannot create YARA compiler</source>
-        <translation>Cannot create YARA compiler</translation>
+        <translation>YARA derleyicisi oluşturulamadı</translation>
     </message>
     <message>
         <source>No YARA rules were loaded</source>
-        <translation>No YARA rules were loaded</translation>
+        <translation>Hiçbir YARA kuralı yüklenmedi</translation>
     </message>
     <message>
         <source>YARA rules path not found</source>
-        <translation>YARA rules path not found</translation>
+        <translation>YARA kurallarının yolu bulunamadı</translation>
     </message>
     <message>
         <source>Cannot build YARA rules</source>
-        <translation>Cannot build YARA rules</translation>
+        <translation>YARA kuralları derlenemedi</translation>
     </message>
     <message>
         <source>Cannot open scan target</source>
-        <translation>Cannot open scan target</translation>
+        <translation>Tarama hedefi açılamadı</translation>
     </message>
     <message>
         <source>YARA scan failed</source>
-        <translation>YARA scan failed</translation>
+        <translation>YARA taraması başarısız oldu</translation>
     </message>
     <message>
         <source>Start</source>
@@ -8442,7 +8442,7 @@ Would you like to download them now?</source>
     <name>XZip</name>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Data</source>
@@ -8480,7 +8480,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Stream</source>
-        <translation>Stream</translation>
+        <translation>Akış</translation>
     </message>
     <message>
         <source>Data</source>
@@ -8499,7 +8499,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Record</source>
-        <translation>Record</translation>
+        <translation>Kayıt</translation>
     </message>
     <message>
         <source>Data</source>
@@ -8581,7 +8581,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>msec</source>
-        <translation>msec</translation>
+        <translation>ms</translation>
     </message>
     <message>
         <source>Stop</source>
@@ -8684,7 +8684,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>SZDD Header</source>
-        <translation>SZDD Header</translation>
+        <translation>SZDD başlığı</translation>
     </message>
     <message>
         <source>Segment %1</source>
