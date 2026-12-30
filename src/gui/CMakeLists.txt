@@ -133,6 +133,19 @@ if(WIN32)
     target_link_libraries(${DIE_GUI_TARGET} PRIVATE Wintrust Crypt32)
 endif()
 
+option(DIE_BUILD_GUI_STOP_TEST "Build the Qt Stop responsiveness regression" OFF)
+if(DIE_BUILD_GUI_STOP_TEST)
+    enable_testing()
+    add_executable(die_gui_stop_test tests/async_stop.cpp ${DIEGUI_SOURCES} ${DIEGUI_RESOURCES})
+    # Qt 6 generates headers for relative UI paths outside the target's
+    # include directory. Isolate them from the application's Ninja rules.
+    set_target_properties(die_gui_stop_test PROPERTIES AUTOGEN_BUILD_DIR "${CMAKE_CURRENT_BINARY_DIR}/tests/stop_autogen")
+    get_target_property(_die_gui_libs ${DIE_GUI_TARGET} LINK_LIBRARIES)
+    target_link_libraries(die_gui_stop_test PRIVATE ${_die_gui_libs})
+    add_test(NAME die.gui_stop COMMAND die_gui_stop_test)
+    set_tests_properties(die.gui_stop PROPERTIES TIMEOUT 30 ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+endif()
+
 if(TARGET die_translations)
     add_dependencies(${DIE_GUI_TARGET} die_translations)
 endif()
