@@ -469,59 +469,59 @@
     <name>DiE_ScriptDatabaseUpdate</name>
     <message>
         <source>Network error while checking for database updates</source>
-        <translation>Network error while checking for database updates</translation>
+        <translation>Veritabanı güncellemeleri denetlenirken ağ hatası oluştu</translation>
     </message>
     <message>
         <source>Failed to get remote database info</source>
-        <translation>Failed to get remote database info</translation>
+        <translation>Uzak veritabanı bilgileri alınamadı</translation>
     </message>
     <message>
         <source>No %1 found in release</source>
-        <translation></translation>
+        <translation>Sürümde %1 bulunamadı</translation>
     </message>
     <message>
         <source>Updating main database</source>
-        <translation>Veritabanı yüklenemiyor</translation>
+        <translation>Ana veritabanı güncelleniyor</translation>
     </message>
     <message>
         <source>Main database updated successfully</source>
-        <translation>Main database updated successfully</translation>
+        <translation>Ana veritabanı başarıyla güncellendi</translation>
     </message>
     <message>
         <source>Updating extra database</source>
-        <translation>Ekstra veritabanı</translation>
+        <translation>Ek veritabanı güncelleniyor</translation>
     </message>
     <message>
         <source>Extra database updated successfully</source>
-        <translation>Extra database updated successfully</translation>
+        <translation>Ek veritabanı başarıyla güncellendi</translation>
     </message>
     <message>
         <source>Failed to create temporary directory</source>
-        <translation>Failed to create temporary directory</translation>
+        <translation>Geçici dizin oluşturulamadı</translation>
     </message>
     <message>
         <source>Failed to download file</source>
-        <translation>Failed to open downloaded zip file</translation>
+        <translation>Dosya indirilemedi</translation>
     </message>
     <message>
         <source>Downloaded file is empty</source>
-        <translation>Downloaded file is empty</translation>
+        <translation>İndirilen dosya boş</translation>
     </message>
     <message>
         <source>Failed to open downloaded zip file</source>
-        <translation>Failed to open downloaded zip file</translation>
+        <translation>İndirilen ZIP dosyası açılamadı</translation>
     </message>
     <message>
         <source>Downloaded file is not a valid ZIP archive</source>
-        <translation>Downloaded file is not a valid ZIP archive</translation>
+        <translation>İndirilen dosya geçerli bir ZIP arşivi değil</translation>
     </message>
     <message>
         <source>Failed to initialize ZIP unpacking</source>
-        <translation>Failed to initialize ZIP unpacking</translation>
+        <translation>ZIP ayıklama işlemi başlatılamadı</translation>
     </message>
     <message>
         <source>Failed to extract archive: no files extracted</source>
-        <translation>Failed to extract archive: no files extracted</translation>
+        <translation>Arşiv ayıklanamadı: Hiçbir dosya çıkarılmadı</translation>
     </message>
 </context>
 <context>
@@ -1425,7 +1425,7 @@
     </message>
     <message>
         <source>Image information</source>
-        <translation>Image information</translation>
+        <translation>Görüntü bilgileri</translation>
     </message>
     <message>
         <source>Close</source>
@@ -1437,27 +1437,27 @@
     </message>
     <message>
         <source>Image file does not exist</source>
-        <translation></translation>
+        <translation>Görüntü dosyası bulunamadı</translation>
     </message>
     <message>
         <source>Failed to load image</source>
-        <translation>Failed to save image to %1</translation>
+        <translation>Görüntü yüklenemedi</translation>
     </message>
     <message>
         <source>Zoom In</source>
-        <translation>Zoom In</translation>
+        <translation>Yakınlaştır</translation>
     </message>
     <message>
         <source>Zoom Out</source>
-        <translation>Zoom Out</translation>
+        <translation>Uzaklaştır</translation>
     </message>
     <message>
         <source>Actual Size</source>
-        <translation>Actual Size</translation>
+        <translation>Gerçek boyut</translation>
     </message>
     <message>
         <source>Fit to Window</source>
-        <translation>Fit to Window</translation>
+        <translation>Pencereye sığdır</translation>
     </message>
     <message>
         <source>Copy</source>
@@ -1469,7 +1469,7 @@
     </message>
     <message>
         <source>Save Image</source>
-        <translation>Save Image</translation>
+        <translation>Görüntüyü kaydet</translation>
     </message>
     <message>
         <source>Images</source>
@@ -1477,23 +1477,23 @@
     </message>
     <message>
         <source>Failed to save image to %1</source>
-        <translation>Failed to save image to %1</translation>
+        <translation>Görüntü %1 konumuna kaydedilemedi</translation>
     </message>
     <message>
         <source>No image loaded</source>
-        <translation>No image loaded</translation>
+        <translation>Yüklü görüntü yok</translation>
     </message>
     <message>
         <source>Size</source>
-        <translation>Boy</translation>
+        <translation>Boyut</translation>
     </message>
     <message>
         <source>Format</source>
-        <translation>Biçem</translation>
+        <translation>Biçim</translation>
     </message>
     <message>
         <source>Zoom</source>
-        <translation>Yaklaştır</translation>
+        <translation>Yakınlaştırma</translation>
     </message>
 </context>
 <context>
@@ -2330,21 +2330,23 @@
     </message>
     <message>
         <source>Missing Resources</source>
-        <translation>Missing Resources</translation>
+        <translation>Eksik kaynaklar</translation>
     </message>
     <message>
         <source>The following resources are missing from the MSIX package</source>
-        <translation></translation>
+        <translation>MSIX paketinde şu kaynaklar eksik</translation>
     </message>
     <message>
         <source>Path</source>
-        <translation>Path</translation>
+        <translation>Yol</translation>
     </message>
     <message>
         <source>
 
 Would you like to download them now?</source>
-        <translation>Would you like to download them now?</translation>
+        <translation>
+
+Şimdi indirmek ister misiniz?</translation>
     </message>
 </context>
 <context>
@@ -5197,7 +5199,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Current</source>
-        <translation></translation>
+        <translation>Geçerli</translation>
     </message>
     <message>
         <source>OK</source>
@@ -6744,7 +6746,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>AVX2</source>
-        <translation></translation>
+        <translation>AVX2</translation>
     </message>
     <message>
         <source>Default</source>
@@ -6831,7 +6833,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Color palette</source>
-        <translation></translation>
+        <translation>Renk paleti</translation>
     </message>
     <message>
         <source>Overlay</source>
@@ -7457,7 +7459,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>...</source>
-        <translation></translation>
+        <translation>...</translation>
     </message>
     <message>
         <source>Filter</source>
@@ -8127,79 +8129,79 @@ Would you like to download them now?</source>
     <name>XUpdate</name>
     <message>
         <source>Cannot find ZIP asset %1 in release %2.</source>
-        <translation>Cannot find ZIP asset %1 in release %2.</translation>
+        <translation>%2 sürümünde %1 adlı ZIP dosyası bulunamadı.</translation>
     </message>
     <message>
         <source>Downloading %1</source>
-        <translation></translation>
+        <translation>%1 indiriliyor</translation>
     </message>
     <message>
         <source>Failed to download</source>
-        <translation>Failed to open downloaded zip file</translation>
+        <translation>İndirme başarısız oldu</translation>
     </message>
     <message>
         <source>Extracting %1</source>
-        <translation>Ayıkla</translation>
+        <translation>%1 ayıklanıyor</translation>
     </message>
     <message>
         <source>Cannot create temporary unpack directory.</source>
-        <translation>Cannot create temporary unpack directory.</translation>
+        <translation>Geçici ayıklama dizini oluşturulamadı.</translation>
     </message>
     <message>
         <source>Invalid ZIP archive</source>
-        <translation>Geçersiz boy</translation>
+        <translation>Geçersiz ZIP arşivi</translation>
     </message>
     <message>
         <source>Cannot open downloaded ZIP</source>
-        <translation>Dosya açılmıyor</translation>
+        <translation>İndirilen ZIP arşivi açılamadı</translation>
     </message>
     <message>
         <source>updated successfully.</source>
-        <translation>Main database updated successfully</translation>
+        <translation>başarıyla güncellendi.</translation>
     </message>
     <message>
         <source>Failed to extract %1.</source>
-        <translation>Failed to extract %1.</translation>
+        <translation>%1 ayıklanamadı.</translation>
     </message>
     <message>
         <source>Unsupported GitHub release URL</source>
-        <translation></translation>
+        <translation>Desteklenmeyen GitHub sürüm adresi</translation>
     </message>
     <message>
         <source>Checking %1</source>
-        <translation>Denetle</translation>
+        <translation>%1 denetleniyor</translation>
     </message>
     <message>
         <source>Cannot fetch release metadata for %1.</source>
-        <translation>Cannot fetch release metadata for %1.</translation>
+        <translation>%1 için sürüm bilgileri alınamadı.</translation>
     </message>
     <message>
         <source>Invalid release body for %1. Expected date=yyyy-MM-dd.</source>
-        <translation>Invalid release body for %1. Expected date=yyyy-MM-dd.</translation>
+        <translation>%1 için sürüm açıklaması geçersiz. Beklenen biçim: date=yyyy-MM-dd.</translation>
     </message>
     <message>
         <source>No local info.ini for %1. Bootstrapping from GitHub release %2.</source>
-        <translation>No local info.ini for %1. Bootstrapping from GitHub release %2.</translation>
+        <translation>%1 için yerel info.ini dosyası bulunamadı. İlk kurulum GitHub üzerindeki %2 sürümünden yapılıyor.</translation>
     </message>
     <message>
         <source>Cannot read local info.ini for %1, skipping.</source>
-        <translation>Cannot read local info.ini for %1, skipping.</translation>
+        <translation>%1 için yerel info.ini dosyası okunamadı, atlanıyor.</translation>
     </message>
     <message>
         <source>Updating</source>
-        <translation>Update</translation>
+        <translation>Güncelleniyor</translation>
     </message>
     <message>
         <source>local</source>
-        <translation></translation>
+        <translation>yerel</translation>
     </message>
     <message>
         <source>remote</source>
-        <translation></translation>
+        <translation>uzak</translation>
     </message>
     <message>
         <source>is up to date</source>
-        <translation></translation>
+        <translation>güncel</translation>
     </message>
 </context>
 <context>
