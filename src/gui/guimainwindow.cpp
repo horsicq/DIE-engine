@@ -125,6 +125,7 @@ GuiMainWindow::GuiMainWindow(QWidget *pParent)
     g_xOptions.addID(XOptions::ID_VIEW_ADVANCED, false);
     g_xOptions.addID(XOptions::ID_VIEW_SIZES, "");
     g_xOptions.addID(XOptions::ID_VIEW_STYLE, "Fusion");
+    g_xOptions.addID(XOptions::ID_VIEW_COLORSCHEME, "");
     g_xOptions.addID(XOptions::ID_VIEW_LANG, "System");
     g_xOptions.addID(XOptions::ID_VIEW_FONT_CONTROLS, XOptions::getDefaultFont().toString());
     g_xOptions.addID(XOptions::ID_VIEW_FONT_TABLEVIEWS, XOptions::getMonoFont().toString());
@@ -273,6 +274,7 @@ void GuiMainWindow::on_toolButtonOptions_clicked()
 
     dialogOptions.exec();
 
+    XOptions::adjustApplicationView(X_APPLICATIONNAME, &g_xOptions);
     adjustView();
     adjustFile();
 }
