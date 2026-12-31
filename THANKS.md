@@ -116,6 +116,17 @@
     </td>
 </tr>
 <tr>
+    <td><img src="https://github.com/horsicq/DIE-engine/blob/master/images/thanks/AsoiX.png" /></td>
+    <td>
+      <p>
+        <big><b>AsoiX</b></big>
+      </p>
+      <p>
+        GitHub: <a href="https://github.com/AsoiX-exe">AsoiX-exe</a>
+      </p>
+    </td>
+</tr>
+<tr>
     <td><img src="https://github.com/horsicq/DIE-engine/blob/master/images/thanks/Avroke.png" /></td>
     <td>
       <p>
