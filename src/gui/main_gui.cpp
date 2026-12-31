@@ -79,6 +79,7 @@ int main(int argc, char *argv[])
 #endif
     xOptions.addID(XOptions::ID_VIEW_LANG, "System");
     xOptions.addID(XOptions::ID_VIEW_STYLE, "Fusion");
+    xOptions.addID(XOptions::ID_VIEW_COLORSCHEME, "");
     xOptions.addID(XOptions::ID_VIEW_SINGLEAPPLICATION, false);
 
     xOptions.load();
