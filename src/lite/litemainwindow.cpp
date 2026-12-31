@@ -83,17 +83,8 @@ LiteMainWindow::~LiteMainWindow()
 
 void LiteMainWindow::processFile(const QString &sFileName)
 {
-    QString _sFileName = sFileName;
-
-    ui->plainTextEditResult->clear();
-
-    _sFileName = QDir().toNativeSeparators(_sFileName);
-
-    ui->lineEditFileName->setText(_sFileName);
-
+    ui->lineEditFileName->setText(QDir::toNativeSeparators(sFileName));
     ui->comboBoxType->clear();
-    XFormats::setFileTypeComboBox(XBinary::FT_UNKNOWN, _sFileName, ui->comboBoxType);
-
     process();
 }
 
@@ -126,7 +117,22 @@ void LiteMainWindow::process()
 {
     QString _sFileName = ui->lineEditFileName->text().trimmed();
 
+    ui->plainTextEditResult->clear();
+    ui->labelScanTime->clear();
+
     if (_sFileName != "") {
+        QFileInfo fileInfo(_sFileName);
+        if (!fileInfo.exists() || fileInfo.isDir()) {
+            ui->comboBoxType->clear();
+            QString sError = fileInfo.exists() ? tr("Cannot open file") : tr("Cannot find file");
+            ui->plainTextEditResult->setPlainText(QString("%1: %2").arg(sError, _sFileName));
+            return;
+        }
+
+        if (ui->comboBoxType->count() == 0) {
+            XFormats::setFileTypeComboBox(XBinary::FT_UNKNOWN, _sFileName, ui->comboBoxType);
+        }
+
         XScanEngine::SCAN_OPTIONS scanOptions = {};
 
         scanOptions.bShowType = true;
