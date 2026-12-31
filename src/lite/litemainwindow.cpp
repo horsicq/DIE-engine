@@ -89,6 +89,7 @@ void LiteMainWindow::processFile(const QString &sFileName)
 
     ui->lineEditFileName->setText(_sFileName);
 
+    ui->comboBoxType->clear();
     XFormats::setFileTypeComboBox(XBinary::FT_UNKNOWN, _sFileName, ui->comboBoxType);
 
     process();
@@ -96,7 +97,11 @@ void LiteMainWindow::processFile(const QString &sFileName)
 
 void LiteMainWindow::on_pushButtonScan_clicked()
 {
-    process();
+    if (ui->lineEditFileName->isModified()) {
+        processFile(ui->lineEditFileName->text().trimmed());
+    } else {
+        process();
+    }
 }
 
 void LiteMainWindow::on_pushButtonExit_clicked()
