@@ -59,6 +59,12 @@ if(APPLE AND EXISTS "${X_MACOS_ICON}")
     list(APPEND DIE_GUI_SOURCES "${X_MACOS_ICON}")
 endif()
 
+# Set before creating the GUI so TARGET_FILE_DIR in die_gui_data does
+# not introduce a dependency back to the executable.
+if(POLICY CMP0112)
+    cmake_policy(SET CMP0112 NEW)
+endif()
+
 if(ANDROID AND DIE_QT_MAJOR EQUAL 6)
     qt_add_executable(${DIE_GUI_TARGET} ${DIE_GUI_SOURCES})
 else()
@@ -148,6 +154,36 @@ endif()
 
 if(TARGET die_translations)
     add_dependencies(${DIE_GUI_TARGET} die_translations)
+endif()
+
+# XOptions resolves $data relative to the application, even before installation.
+# Keep the files up to date when only a theme or translation changes.
+if(NOT ANDROID)
+    set(_die_data_dir "$<TARGET_FILE_DIR:${DIE_GUI_TARGET}>")
+    if(APPLE)
+        set(_die_data_dir "$<TARGET_BUNDLE_CONTENT_DIR:${DIE_GUI_TARGET}>/Resources")
+    endif()
+
+    set(_die_copy_data
+        COMMAND "${CMAKE_COMMAND}" -E copy_directory
+            "${CMAKE_SOURCE_DIR}/dep/XStyles/qss" "${_die_data_dir}/qss")
+    if(die_translations_QM_FILES)
+        list(APPEND _die_copy_data
+            COMMAND "${CMAKE_COMMAND}" -E make_directory "${_die_data_dir}/lang"
+            COMMAND "${CMAKE_COMMAND}" -E copy_if_different
+                ${die_translations_QM_FILES} "${_die_data_dir}/lang")
+    endif()
+
+    if(POLICY CMP0112)
+        add_custom_target(die_gui_data ${_die_copy_data} VERBATIM)
+        if(TARGET die_translations)
+            add_dependencies(die_gui_data die_translations)
+        endif()
+        add_dependencies(${DIE_GUI_TARGET} die_gui_data)
+    else()
+        # CMake 3.18 has no CMP0112.
+        add_custom_command(TARGET ${DIE_GUI_TARGET} POST_BUILD ${_die_copy_data} VERBATIM)
+    endif()
 endif()
 
 if(UNIX AND NOT APPLE)
