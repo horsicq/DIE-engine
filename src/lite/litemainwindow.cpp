@@ -43,6 +43,7 @@ LiteMainWindow::LiteMainWindow(QWidget *pParent) : QMainWindow(pParent), ui(new 
     g_xOptions.addID(XOptions::ID_SCAN_FLAG_ALLTYPES, false);
     g_xOptions.addID(XOptions::ID_SCAN_DIE_DATABASE_MAIN_PATH, "$data/db");
     g_xOptions.addID(XOptions::ID_SCAN_DIE_DATABASE_CUSTOM_PATH, "$data/db_custom");
+    g_xOptions.addID(XOptions::ID_SCAN_DIE_DATABASE_CUSTOM_ENABLED, false);
 
     g_xOptions.load();
 
@@ -53,6 +54,7 @@ LiteMainWindow::LiteMainWindow(QWidget *pParent) : QMainWindow(pParent), ui(new 
     ui->comboBoxDatabases->setValue(XScanEngine::getDatabasesFromGlobalOptions(&g_xOptions));
 
     ui->comboBoxDatabases->setItemEnabled(1, false);
+    connect(ui->comboBoxDatabases, &XComboBoxEx::valueChanged, this, [this]() { g_bInit = false; });
 
     setAcceptDrops(true);
     installEventFilter(this);
@@ -127,7 +129,6 @@ void LiteMainWindow::process()
     if (_sFileName != "") {
         XScanEngine::SCAN_OPTIONS scanOptions = {};
 
-        scanOptions.bUseCustomDatabase = true;
         scanOptions.bShowType = true;
         scanOptions.bShowVersion = true;
         scanOptions.bShowInfo = true;
