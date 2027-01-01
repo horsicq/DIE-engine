@@ -2191,7 +2191,7 @@
     </message>
     <message>
         <source>Unpack</source>
-        <translation>Entpackt</translation>
+        <translation>Entpacken</translation>
     </message>
     <message>
         <source>Overlay</source>
