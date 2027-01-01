@@ -49,7 +49,7 @@
     </message>
     <message>
         <source>Cannot open archive</source>
-        <translation>Cannot open archive</translation>
+        <translation>Kann nicht das Archiv öffnen</translation>
     </message>
 </context>
 <context>
@@ -194,7 +194,7 @@
     </message>
     <message>
         <source>Unknown compression method</source>
-        <translation>Unknown compression method</translation>
+        <translation>Unbekannte Komprimierungsmethode</translation>
     </message>
 </context>
 <context>
@@ -469,7 +469,7 @@
     <name>DiE_ScriptDatabaseUpdate</name>
     <message>
         <source>Network error while checking for database updates</source>
-        <translation>Network error while checking for database updates</translation>
+        <translation>Netzwerkfehler während dem prüfen der Datenbankupdates</translation>
     </message>
     <message>
         <source>Failed to get remote database info</source>
@@ -477,7 +477,7 @@
     </message>
     <message>
         <source>No %1 found in release</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>Updating main database</source>
@@ -485,7 +485,7 @@
     </message>
     <message>
         <source>Main database updated successfully</source>
-        <translation>Main database updated successfully</translation>
+        <translation>Hauptdatenbank erfolgreich aktualisiert</translation>
     </message>
     <message>
         <source>Updating extra database</source>
@@ -497,7 +497,7 @@
     </message>
     <message>
         <source>Failed to create temporary directory</source>
-        <translation>Failed to create temporary directory</translation>
+        <translation>Erstellen des temporären Verzeichnisses ist fehlgeschlagen</translation>
     </message>
     <message>
         <source>Failed to download file</source>
@@ -505,15 +505,15 @@
     </message>
     <message>
         <source>Downloaded file is empty</source>
-        <translation>Downloaded file is empty</translation>
+        <translation>Heruntergeladene Datei ist leer</translation>
     </message>
     <message>
         <source>Failed to open downloaded zip file</source>
-        <translation>Failed to open downloaded zip file</translation>
+        <translation>Fehlgeschlagen die runtergeladene ZIP Datei zu öffnen</translation>
     </message>
     <message>
         <source>Downloaded file is not a valid ZIP archive</source>
-        <translation>Downloaded file is not a valid ZIP archive</translation>
+        <translation>Heruntergeladene Datei ist kein gültiges ZIP Archiv</translation>
     </message>
     <message>
         <source>Failed to initialize ZIP unpacking</source>
@@ -647,11 +647,11 @@
     </message>
     <message>
         <source>Invalid parameters provided</source>
-        <translation>Invalid parameters provided</translation>
+        <translation>Ungültiger Parameter angegeben</translation>
     </message>
     <message>
         <source>File name cannot be empty</source>
-        <translation>File name cannot be empty</translation>
+        <translation>Dateiname kann nicht leer sein</translation>
     </message>
 </context>
 <context>
@@ -1437,7 +1437,7 @@
     </message>
     <message>
         <source>Image file does not exist</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>Failed to load image</source>
@@ -1445,11 +1445,11 @@
     </message>
     <message>
         <source>Zoom In</source>
-        <translation>Zoom In</translation>
+        <translation>Reinzoomen</translation>
     </message>
     <message>
         <source>Zoom Out</source>
-        <translation>Zoom Out</translation>
+        <translation>Rauszoomen</translation>
     </message>
     <message>
         <source>Actual Size</source>
@@ -1481,7 +1481,7 @@
     </message>
     <message>
         <source>No image loaded</source>
-        <translation>No image loaded</translation>
+        <translation>Kein Bild geladen</translation>
     </message>
     <message>
         <source>Size</source>
@@ -2290,7 +2290,7 @@
     </message>
     <message>
         <source>Advanced</source>
-        <translation>Fortgeschritten</translation>
+        <translation>Erweitert</translation>
     </message>
     <message>
         <source>Demangle</source>
@@ -2330,11 +2330,11 @@
     </message>
     <message>
         <source>Missing Resources</source>
-        <translation>Missing Resources</translation>
+        <translation>Fehlende Ressourcen</translation>
     </message>
     <message>
         <source>The following resources are missing from the MSIX package</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>Path</source>
@@ -3966,7 +3966,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>strings found</source>
-        <translation>Nichts gefunden</translation>
+        <translation>strings found</translation>
     </message>
     <message>
         <source>Sorting</source>
@@ -4290,11 +4290,11 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Entropy view not implemented yet</source>
-        <translation>Entropy view not implemented yet</translation>
+        <translation>Entropieansicht noch nicht implementiert</translation>
     </message>
     <message>
         <source>Hash view not implemented yet</source>
-        <translation>Hash view not implemented yet</translation>
+        <translation>Hashansicht noch nicht implementiert</translation>
     </message>
     <message>
         <source>Name</source>
@@ -4745,11 +4745,11 @@ Would you like to download them now?</source>
     <name>XDecompress</name>
     <message>
         <source>Invalid CRC</source>
-        <translation>Invalid CRC</translation>
+        <translation>Ungültige CRC</translation>
     </message>
     <message>
         <source>Unknown compression method</source>
-        <translation>Unknown compression method</translation>
+        <translation>Unbekannte Komprimierungsmethode</translation>
     </message>
 </context>
 <context>
@@ -4816,7 +4816,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Advanced</source>
-        <translation>Fortgeschritten</translation>
+        <translation>Erweitert</translation>
     </message>
     <message>
         <source>Remaining:</source>
@@ -4945,7 +4945,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Cannot load file</source>
-        <translation>Kann Datei nicht laden</translation>
+        <translation>Kann die Datei nicht laden</translation>
     </message>
 </context>
 <context>
@@ -5120,7 +5120,7 @@ Would you like to download them now?</source>
     <name>XExtractor</name>
     <message>
         <source>Mode is not available for this file type</source>
-        <translation>Mode is not available for this file type</translation>
+        <translation>Mode ist nicht verfügbar für diesen Dateitypen</translation>
     </message>
 </context>
 <context>
@@ -5197,7 +5197,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Current</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>OK</source>
@@ -5261,7 +5261,7 @@ Would you like to download them now?</source>
     <name>XFSizeDialog</name>
     <message>
         <source>Edit Size</source>
-        <translation>Edit Size</translation>
+        <translation>Größe ändern</translation>
     </message>
     <message>
         <source>Hex</source>
@@ -5288,7 +5288,7 @@ Would you like to download them now?</source>
     <name>XFStringDialog</name>
     <message>
         <source>Edit String</source>
-        <translation>Edit String</translation>
+        <translation>Zeichenkette ändern</translation>
     </message>
     <message>
         <source>OK</source>
@@ -5330,7 +5330,7 @@ Would you like to download them now?</source>
     <name>XFValueDialog</name>
     <message>
         <source>Edit Value</source>
-        <translation>Edit Value</translation>
+        <translation>Wert ändern</translation>
     </message>
     <message>
         <source>Hex</source>
@@ -5570,7 +5570,7 @@ Would you like to download them now?</source>
     <name>XFormats</name>
     <message>
         <source>Cannot unpack</source>
-        <translation>Cannot unpack</translation>
+        <translation>Kann nicht entpackt werden</translation>
     </message>
     <message>
         <source>Path traversal detected</source>
@@ -6046,7 +6046,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Class info</source>
-        <translation>Class info</translation>
+        <translation>Klasseninfo</translation>
     </message>
     <message>
         <source>Interfaces</source>
@@ -6708,7 +6708,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Set system environment variable</source>
-        <translation>Set system environment variable</translation>
+        <translation>Systemumgebungsvariable setzen</translation>
     </message>
     <message>
         <source>Controls</source>
@@ -6744,7 +6744,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>AVX2</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>Default</source>
@@ -6831,7 +6831,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Color palette</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>Overlay</source>
@@ -7065,7 +7065,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Last error</source>
-        <translation>Last error</translation>
+        <translation>Letzter Fehler</translation>
     </message>
     <message>
         <source>Recursive scan</source>
@@ -7457,7 +7457,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>...</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>Filter</source>
@@ -7508,19 +7508,19 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Invalid data</source>
-        <translation>Invalid data</translation>
+        <translation>Ungültige data</translation>
     </message>
     <message>
         <source>Unexpected end of data</source>
-        <translation>Unexpected end of data</translation>
+        <translation>Unerwartetes Ende der Daten</translation>
     </message>
     <message>
         <source>Cannot unpack data</source>
-        <translation>Cannot unpack data</translation>
+        <translation>Dateien können nicht entpackt werden</translation>
     </message>
     <message>
         <source>Invalid format data</source>
-        <translation>Invalid format data</translation>
+        <translation>Ungültige Formatdaten</translation>
     </message>
 </context>
 <context>
@@ -8131,7 +8131,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Downloading %1</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>Failed to download</source>
@@ -8163,7 +8163,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Unsupported GitHub release URL</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>Checking %1</source>
@@ -8183,7 +8183,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>Cannot read local info.ini for %1, skipping.</source>
-        <translation>Cannot read local info.ini for %1, skipping.</translation>
+        <translation>Kann die lokale info.ini nicht lesen %1, Überspringe.</translation>
     </message>
     <message>
         <source>Updating</source>
@@ -8191,15 +8191,15 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>local</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>remote</source>
-        <translation></translation>
+        <translation />
     </message>
     <message>
         <source>is up to date</source>
-        <translation></translation>
+        <translation />
     </message>
 </context>
 <context>
@@ -8401,11 +8401,11 @@ Would you like to download them now?</source>
     <name>XYara</name>
     <message>
         <source>Invalid YARA compiler</source>
-        <translation>Invalid YARA compiler</translation>
+        <translation>Ungültiger YARA compiler</translation>
     </message>
     <message>
         <source>Cannot open rules file</source>
-        <translation>Cannot open rules file</translation>
+        <translation>Kann nicht die Regeldateien öffnen</translation>
     </message>
     <message>
         <source>Cannot create YARA compiler</source>
@@ -8413,7 +8413,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>No YARA rules were loaded</source>
-        <translation>No YARA rules were loaded</translation>
+        <translation>Keine YARA Regeln wurden geladen</translation>
     </message>
     <message>
         <source>YARA rules path not found</source>
@@ -8429,7 +8429,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>YARA scan failed</source>
-        <translation>YARA scan failed</translation>
+        <translation>YARA Scan fehlgeschlagen</translation>
     </message>
     <message>
         <source>Start</source>
@@ -8587,7 +8587,7 @@ Would you like to download them now?</source>
     </message>
 </context>
 <context>
-    <name></name>
+    <name />
     <message>
         <source>Add alignment</source>
         <translation>Ausrichtung hinzufügen</translation>
@@ -8710,7 +8710,7 @@ Would you like to download them now?</source>
     </message>
     <message>
         <source>UNKNOWN</source>
-        <translation>UNKNOWN</translation>
+        <translation>Unbekannt</translation>
     </message>
 </context>
 </TS>
