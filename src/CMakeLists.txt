@@ -148,3 +148,45 @@ add_subdirectory(console)
 if(DIE_BUILD_LITE)
     add_subdirectory(lite)
 endif()
+
+# --- Linux / Wayland desktop integration (.desktop, hicolor icons, metainfo) ---
+if(UNIX AND NOT APPLE AND DIE_BUILD_GUI)
+    include(GNUInstallDirs)
+
+    set(DIE_LINUX_DIR    "${CMAKE_CURRENT_LIST_DIR}/../LINUX")
+    set(DIE_DESKTOP_SRC  "${DIE_LINUX_DIR}/io.github.horsicq.detect-it-easy.desktop")
+    set(DIE_METAINFO_SRC "${DIE_LINUX_DIR}/io.github.horsicq.detect-it-easy.metainfo.xml")
+    set(DIE_HICOLOR_SRC  "${DIE_LINUX_DIR}/hicolor")
+
+    if(EXISTS "${DIE_DESKTOP_SRC}")
+        install(FILES "${DIE_DESKTOP_SRC}"
+            DESTINATION "${CMAKE_INSTALL_DATADIR}/applications"
+        )
+    endif()
+    if(EXISTS "${DIE_METAINFO_SRC}")
+        install(FILES "${DIE_METAINFO_SRC}"
+            DESTINATION "${CMAKE_INSTALL_DATADIR}/metainfo"
+        )
+    endif()
+    if(EXISTS "${DIE_HICOLOR_SRC}")
+        install(DIRECTORY "${DIE_HICOLOR_SRC}"
+            DESTINATION "${CMAKE_INSTALL_DATADIR}/icons"
+        )
+    endif()
+
+    option(DIE_INSTALL_LOCAL_DESKTOP "Register .desktop file and hicolor icons in ~/.local/share on build" ON)
+    if(DIE_INSTALL_LOCAL_DESKTOP AND TARGET DetectItEasy AND EXISTS "${DIE_DESKTOP_SRC}" AND EXISTS "${DIE_HICOLOR_SRC}")
+        add_custom_target(die_local_desktop ALL
+            DEPENDS DetectItEasy
+            COMMAND ${CMAKE_COMMAND} -E make_directory "$ENV{HOME}/.local/share/applications"
+            COMMAND ${CMAKE_COMMAND} -E make_directory "$ENV{HOME}/.local/share/icons/hicolor"
+            COMMAND ${CMAKE_COMMAND} -E copy_directory
+                "${DIE_HICOLOR_SRC}"
+                "$ENV{HOME}/.local/share/icons/hicolor"
+            COMMAND sh -c "sed -e 's#^Exec=die#Exec=\"$<TARGET_FILE:DetectItEasy>\"#' -e 's#^Icon=.*#Icon=$ENV{HOME}/.local/share/icons/hicolor/256x256/apps/io.github.horsicq.detect-it-easy.png#' '${DIE_DESKTOP_SRC}' > '$ENV{HOME}/.local/share/applications/io.github.horsicq.detect-it-easy.desktop.tmp' && mv -f '$ENV{HOME}/.local/share/applications/io.github.horsicq.detect-it-easy.desktop.tmp' '$ENV{HOME}/.local/share/applications/io.github.horsicq.detect-it-easy.desktop'"
+            COMMAND sh -c "update-desktop-database \"$ENV{HOME}/.local/share/applications\" 2>/dev/null || true"
+            COMMAND sh -c "gtk-update-icon-cache -f \"$ENV{HOME}/.local/share/icons/hicolor\" 2>/dev/null || true"
+            VERBATIM
+        )
+    endif()
+endif()
