@@ -174,7 +174,7 @@ if(UNIX AND NOT APPLE AND DIE_BUILD_GUI)
         )
     endif()
 
-    option(DIE_INSTALL_LOCAL_DESKTOP "Register .desktop file and hicolor icons in ~/.local/share on build" ON)
+    option(DIE_INSTALL_LOCAL_DESKTOP "Register .desktop file and hicolor icons in ~/.local/share on build" OFF)
     if(DIE_INSTALL_LOCAL_DESKTOP AND TARGET DetectItEasy AND EXISTS "${DIE_DESKTOP_SRC}" AND EXISTS "${DIE_HICOLOR_SRC}")
         add_custom_target(die_local_desktop ALL
             DEPENDS DetectItEasy
